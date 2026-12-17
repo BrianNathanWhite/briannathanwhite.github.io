@@ -3,14 +3,15 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage[top=0.55in, bottom=0.55in, left=0.6in, right=0.6in]{geometry}
-\usepackage[hidelinks]{hyperref}
+\usepackage[hidelinks,pdftitle={Brian N. White - Curriculum Vitae},pdfauthor={Brian N. White}]{hyperref}
 \usepackage{xcolor}
-\usepackage{titlesec}
+\usepackage[nobottomtitles*]{titlesec}
+\renewcommand{\bottomtitlespace}{.06\textheight}
 \usepackage{enumitem}
 
 % Colors
 \definecolor{accent}{HTML}{333333}
-\definecolor{subtle}{HTML}{999999}
+\definecolor{subtle}{HTML}{707070}
 
 % Section formatting
 \titleformat{\section}
@@ -20,6 +21,12 @@
 
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
+
+\newcommand{\conferenceentry}[3]{%
+  \medskip
+  #1. #2.\\
+  {\color{subtle}#3.}\par
+}
 
 \pagestyle{empty}
 
@@ -76,7 +83,9 @@
 \section{publications}
 
 {\footnotesize
-\begin{enumerate}[leftmargin=1.5em, itemsep=1pt, parsep=0pt, topsep=0pt]
+\interlinepenalty=10000 % Keep each citation together across page breaks.
+\begin{enumerate}[leftmargin=1.5em, itemsep=5pt, parsep=0pt, topsep=0pt]
+  \item Downs K, Palia R, Williams K, \textbf{White B}, Ong SS. Neighborhood-level Social Determinants of Health, Loss to Follow-Up, and Surgical Delay in Diabetic Tractional Retinal Detachment. \emph{Ophthalmology Science}. Accepted December 2026 (in press, ref.~XOPS\_101505).
   \item Hadley, Conner, Thomas, Llorente, Gilani, \textbf{White}, et al. Whole blood first resuscitation in blunt vs.\ penetrating trauma: Impact of mechanism of injury. \emph{European Journal of Trauma and Emergency Surgery}, 2026 (in press).
   \item Lassiter, \textbf{White}, Skelton, Ip, Vitolins, Brown. Parental concerns about tap water associated with 4--6-year-old children's increased consumption of sugar-sweetened beverages. \emph{Clinical Pediatrics}, 2026 (epub ahead of print).
   \item Ruley, Moran, Blankenship, Martinez, \textbf{White}, Ahn. Utility of p16, p21, and PRAME immunohistochemistry in melanocytic lesions. \emph{The American Journal of Dermatopathology}, 2026.
@@ -104,7 +113,35 @@
 \textbf{White}, Blanton, Luettich, Smith. Fusing sparse observations and dense simulations for spatial extreme value analysis: Application to U.S.\ coastal sea levels. \emph{arXiv preprint}, 2026. \href{https://arxiv.org/abs/2603.03247}{arXiv} $\cdot$ \href{https://github.com/BrianNathanWhite/evfuse}{code}
 }
 
-\section{presentations}
+\section{accepted conference presentations and abstracts}
+
+{\footnotesize
+\raggedright
+\interlinepenalty=10000
+\href{https://www.sages2027.org/}{\textbf{SAGES Annual Meeting}} \quad Las Vegas, NV \hfill April 6--9, 2027 \\
+{\color{subtle}Abstracts forthcoming in \emph{Surgical Endoscopy}.}\par
+\conferenceentry
+  {Maxwell E, Calisi O, \textbf{White B}, Petty J, McCormack L, McNatt S}
+  {Patient demographic and socioeconomic factors associated with median arcuate ligament release treatment success}
+  {ePoster (ID 160549)}
+\conferenceentry
+  {Calisi O, Maxwell E, \textbf{White B}, Petty J, McCormack L, McNatt S}
+  {Patient factors associated with treatment success after Median Arcuate Ligament Release}
+  {ePoster (ID 160545)}
+\conferenceentry
+  {Calisi O, Zhan-Moodie S, Ots H, Werenski H, Kremers A, \textbf{White B}, Jan S, McCormack L, McNatt S, Fernandez A, Powell M, Chao G}
+  {Investigating the Association between De Novo Gastroesophageal Reflux and Weight Recurrence After Laparoscopic Sleeve Gastrectomy}
+  {Poster (ID 160561)}
+\bigskip
+\href{https://sesc.org/annual-meeting/annual-meeting/}{\textbf{Southeastern Surgical Congress (SESC) Annual Meeting}} \quad Savannah, GA \hfill February 21, 2027\par
+\conferenceentry
+  {\underline{Calisi O} (presenter for the Wake Forest MALS team)}
+  {Evaluating the Radiographic Severity of Preoperative Median Arcuate Ligament Compression with Postoperative Symptom Relief After Median Arcuate Ligament Release}
+  {Quickshot Oral Presentation (Q139)}
+}
+
+\newpage
+\section{past presentations}
 
 {\footnotesize
 {\color{subtle}\itshape Presenting author underlined.} \\[3pt]
